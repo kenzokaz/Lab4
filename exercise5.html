@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise 5</title>
+  </head>
+  <body>
+    <script>
+      function originalFucntion() {
+        function newFunction() {
+          return "This is a new function.";
+        }
+        return newFunction;
+      }
+      let myFunction = originalFucntion();
+      let message = myFunction();
+      alert(message);
+    </script>
+  </body>
+</html>
